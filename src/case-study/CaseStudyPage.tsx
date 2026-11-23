@@ -133,6 +133,11 @@ export default function CaseStudyPage({ study }: { study: CaseStudy }) {
             ))}
           </section>
         )}
+        {study.note && (
+          <p className="faint" style={{ margin: '-24px 0 40px', fontSize: 14 }}>
+            {study.note}
+          </p>
+        )}
       </div>
 
       <div className="view-bar">
@@ -165,6 +170,18 @@ export default function CaseStudyPage({ study }: { study: CaseStudy }) {
             </div>
           ))}
         </section>
+
+        {study.story && (
+          <section className="section" aria-labelledby="story">
+            <div className="story">
+              <p className="eyebrow">{study.story.eyebrow}</p>
+              <h2 className="h2" id="story">
+                {study.story.title}
+              </h2>
+              <div className="story__body">{study.story.body}</div>
+            </div>
+          </section>
+        )}
 
         <section className="section" aria-labelledby="results">
           <h2 className="h2" id="results" style={{ marginBottom: 24 }}>

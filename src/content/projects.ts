@@ -1,8 +1,9 @@
 import type { CaseStudy } from '../case-study/types';
 import { victual } from './victual';
 import { sofron } from './sofron';
+import { edgeforge } from './edgeforge';
 
-export const caseStudies: CaseStudy[] = [victual, sofron];
+export const caseStudies: CaseStudy[] = [victual, sofron, edgeforge];
 
 export interface ProjectCard {
   slug: string;
@@ -35,6 +36,16 @@ export const projects: ProjectCard[] = [
     tags: ['React', 'TypeScript', 'Node + Express', 'PostgreSQL'],
     cover: { src: '/images/sofron/booking-datetime.webp', alt: 'Sofron patient booking flow', bg: '#F7FAFA' },
     href: '/work/sofron',
+    linkLabel: 'Read the case study',
+  },
+  {
+    slug: 'edgeforge',
+    name: 'EdgeForge',
+    summary: 'Sports analytics that finds mispriced lines and grades every pick against the closing line.',
+    status: 'Live · free early access',
+    tags: ['Python', 'Flask', 'PostgreSQL', 'React'],
+    cover: { src: '/images/edgeforge/board.webp', alt: 'EdgeForge Board', bg: '#0E1322' },
+    href: '/work/edgeforge',
     linkLabel: 'Read the case study',
   },
 ];

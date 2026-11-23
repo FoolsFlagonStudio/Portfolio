@@ -11,7 +11,7 @@ What's left before (or after) launch. `npm run todos` lists anything still marke
 - [ ] **Sofron: what you learned**, if you want a line like Victual has (`statsNote` in `src/content/sofron.tsx`).
 
 ## Later
-- [ ] EdgeForge case study (copy `src/content/sofron.tsx`, add it to `src/content/projects.ts`)
+- [ ] EdgeForge: swap the design comps for live screenshots on a day with picks, if you want (`public/images/edgeforge/`)
 - [ ] Re-take the Victual groceries screenshot once the apple → apple juice match is fixed, then swap it in for `public/images/victual/groceries.webp`
 
 ## Contact form (Vercel environment variables)

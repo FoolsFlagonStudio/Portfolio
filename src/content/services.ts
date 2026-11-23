@@ -30,7 +30,7 @@ export const services: Service[] = [
     short: 'Scripts and integrations that take busywork off your plate.',
     long: 'Spreadsheet systems, data pipelines, scrapers and dashboards that turn hours of manual work into a button.',
     deliverables: ['Google Sheets + Apps Script', 'Python scripts + pipelines', 'API integrations', 'Reports + dashboards'],
-    proof: null,
+    proof: { label: 'See EdgeForge', to: '/work/edgeforge' },
   },
   {
     id: 'brand',

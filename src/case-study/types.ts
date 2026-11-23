@@ -39,7 +39,11 @@ export interface CaseStudy {
   /** Put the hero image on its own full-width row (for wide desktop screenshots). */
   heroWide?: boolean;
   problem?: { label: string; text: ReactNode }[];
+  /** Small print under the problem panels, e.g. where the screens come from. */
+  note?: ReactNode;
   chapters: Chapter[];
+  /** A section after the chapters that both views share (it doesn't flip). */
+  story?: { eyebrow: string; title: ReactNode; body: ReactNode };
   stats: { value: ReactNode; label: string }[];
   statsTitle?: string;
   statsNote?: ReactNode;

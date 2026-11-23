@@ -8,7 +8,7 @@ const path = [
   { when: 'Engineering', what: "Flatiron School's Software Engineering bootcamp", note: 'The jump from designing products to building them.' },
   { when: 'Fundamentals', what: 'CS coursework', note: 'Data structures and algorithms, discrete math, computer architecture and Java, preparing for a master’s in computer science.' },
   { when: 'Business', what: 'Topdeck Tavern', note: 'I run an online trading card shop, with an inventory and fulfillment system I built myself in Google Sheets and Apps Script.' },
-  { when: 'Now', what: 'Fools Flagon', note: 'Designing and building my own products, like Victual and Sofron, and open to client work.' },
+  { when: 'Now', what: 'Fools Flagon', note: 'Designing and building my own products, Victual, Sofron and EdgeForge, and open to client work.' },
 ];
 
 const tools: { group: string; items: string[] }[] = [
