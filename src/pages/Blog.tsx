@@ -19,7 +19,7 @@ export default function Blog() {
           Writing on building products end to end: design, engineering, and the things I learned the hard way.
         </p>
         <p className="faint" style={{ marginTop: 16, fontSize: 15 }}>
-          <a href="/blog/rss.xml">RSS feed</a>
+          <Link to="/blog/subscribe">Subscribe via RSS</Link>
         </p>
       </section>
 

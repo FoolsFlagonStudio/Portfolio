@@ -74,7 +74,7 @@ export default function SiteLayout() {
             <a href={site.github} target="_blank" rel="noreferrer">
               GitHub
             </a>
-            <a href="/blog/rss.xml">RSS</a>
+            <Link to="/blog/subscribe">RSS</Link>
             {site.resumeUrl && <a href={site.resumeUrl}>Resume</a>}
           </div>
         </div>

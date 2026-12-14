@@ -109,6 +109,18 @@ write(
   }),
 );
 
+// The subscribe page (rendered by the app; this file gives it its own title and lets the
+// /blog/:slug rewrite in vercel.json find a file).
+write(
+  'blog/subscribe/index.html',
+  page({
+    title: `Subscribe · ${SITE_NAME}`,
+    description: 'Follow the Fools Flagon blog with RSS.',
+    path: '/blog/subscribe',
+    body: '<main class="container"><h1 class="display">Follow the blog.</h1></main>',
+  }),
+);
+
 // RSS, with the full post so Dev.to can import it.
 const items = posts
   .map(
