@@ -50,8 +50,6 @@ export default function BlogPost() {
           )}
         </header>
 
-        {post.cover && <img className="blog-post__cover" src={post.cover} alt={post.coverAlt ?? ''} />}
-
         <div className="prose" onClick={onProseClick} dangerouslySetInnerHTML={{ __html: post.html }} />
 
         <footer className="blog-post__footer">

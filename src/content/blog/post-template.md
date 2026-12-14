@@ -6,7 +6,7 @@ tags: [writing, template]
 draft: true
 # Optional:
 # updated: 2026-12-20         # date of a meaningful edit
-# cover: /images/blog/my-post-cover.webp
+# cover: /images/blog/my-post-devto.png   (1000x420, the Dev.to banner; shown as the blog-list thumbnail)
 # coverAlt: What the cover image shows
 # shareImage: /images/blog/my-post.png   (1200x630, used only for link previews)
 # description: One line for search results and link previews. Defaults to the subtitle.

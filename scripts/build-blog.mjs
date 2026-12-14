@@ -75,7 +75,7 @@ for (const p of posts) {
   const meta = `<p class="eyebrow"><time datetime="${p.date}">${formatDate(p.date)}</time> · ${p.readingMinutes} min read</p>`;
   const body = `<main class="container"><article class="blog-post"><header class="blog-post__header">${meta}<h1 class="blog-post__title">${esc(p.title)}</h1>${
     p.subtitle ? `<p class="lead">${esc(p.subtitle)}</p>` : ''
-  }</header>${p.cover ? `<img class="blog-post__cover" src="${esc(p.cover)}" alt="${esc(p.coverAlt ?? '')}">` : ''}<div class="prose">${p.html}</div></article></main>`;
+  }</header><div class="prose">${p.html}</div></article></main>`;
   const extraHead = [
     `<meta property="article:published_time" content="${p.date}" />`,
     p.updated ? `<meta property="article:modified_time" content="${p.updated}" />` : '',
