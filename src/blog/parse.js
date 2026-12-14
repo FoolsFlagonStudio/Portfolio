@@ -86,6 +86,7 @@ export function parsePost(filename, raw) {
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
     cover: data.cover ? String(data.cover) : undefined,
     coverAlt: data.coverAlt ? String(data.coverAlt) : undefined,
+    shareImage: data.shareImage ? String(data.shareImage) : undefined,
     devto: data.devto ? String(data.devto) : undefined,
     draft: data.draft === true,
     description: String(data.description ?? data.subtitle ?? firstParagraph(body)),

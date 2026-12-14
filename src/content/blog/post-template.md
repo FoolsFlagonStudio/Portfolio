@@ -8,6 +8,7 @@ draft: true
 # updated: 2026-12-20         # date of a meaningful edit
 # cover: /images/blog/my-post-cover.webp
 # coverAlt: What the cover image shows
+# shareImage: /images/blog/my-post.png   (1200x630, used only for link previews)
 # description: One line for search results and link previews. Defaults to the subtitle.
 # devto: https://dev.to/your-name/your-post   # adds a "Discuss on DEV" button
 # slug: custom-url            # defaults to the file name

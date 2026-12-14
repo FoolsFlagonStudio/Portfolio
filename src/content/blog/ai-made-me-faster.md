@@ -3,6 +3,7 @@ title: AI Made Me Faster. It Didn't Make Me an Engineer.
 subtitle: How I went from avoiding AI for coding to using it every day, why I still haven't found "the best way" to use it, and a story about a coworker's fantasy football app that stuck with me.
 date: 2026-12-14
 tags: [ai, programming, career, productivity]
+shareImage: /images/blog/ai-made-me-faster.png
 ---
 
 It's December 2026, and at this point AI is almost unavoidable in day-to-day life, and it's even more true in the engineering world. Pretty much any job listing you look at mentions AI or using AI tools, and it's turning into a real cultural divide. On one side, people are diving in completely. On the other, there are people who refuse to touch it at all, even if it costs them a job.

@@ -86,7 +86,7 @@ for (const p of posts) {
     .join('\n    ');
   write(
     `blog/${p.slug}/index.html`,
-    page({ title: `${p.title} · ${SITE_NAME}`, ogTitle: p.title, description: p.description, path: `/blog/${p.slug}`, image: p.cover, type: 'article', extraHead, body }),
+    page({ title: `${p.title} · ${SITE_NAME}`, ogTitle: p.title, description: p.description, path: `/blog/${p.slug}`, image: p.shareImage ?? p.cover, type: 'article', extraHead, body }),
   );
 }
 

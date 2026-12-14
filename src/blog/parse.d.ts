@@ -8,6 +8,8 @@ export interface Post {
   tags: string[];
   cover?: string;
   coverAlt?: string;
+  /** Link-preview image (og:image) only; not shown on the page. Falls back to cover. */
+  shareImage?: string;
   /** Link to the Dev.to copy, shown as "Discuss on DEV". */
   devto?: string;
   draft: boolean;
