@@ -94,9 +94,11 @@ for (const p of posts) {
 const list = posts
   .map(
     (p) =>
-      `<li><a class="post-row" href="/blog/${p.slug}"><p class="label">${formatDate(p.date)}</p><h2 class="post-row__title">${esc(p.title)}</h2>${
+      `<li><a class="post-row${p.cover ? ' post-row--thumb' : ''}" href="/blog/${p.slug}">${
+        p.cover ? `<img class="post-row__thumb" src="${esc(p.cover)}" alt="" loading="lazy">` : ''
+      }<div class="post-row__body"><p class="label">${formatDate(p.date)}</p><h2 class="post-row__title">${esc(p.title)}</h2>${
         p.subtitle ? `<p class="post-row__subtitle">${esc(p.subtitle)}</p>` : ''
-      }</a></li>`,
+      }</div></a></li>`,
   )
   .join('');
 write(

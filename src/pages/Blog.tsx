@@ -30,7 +30,9 @@ export default function Blog() {
           <ol className="post-list">
             {posts.map((p) => (
               <li key={p.slug}>
-                <Link to={`/blog/${p.slug}`} className="post-row">
+                <Link to={`/blog/${p.slug}`} className={p.cover ? 'post-row post-row--thumb' : 'post-row'}>
+                  {p.cover && <img className="post-row__thumb" src={p.cover} alt="" loading="lazy" />}
+                  <div className="post-row__body">
                   <p className="label">
                     <time dateTime={p.date}>{formatDate(p.date)}</time> · {p.readingMinutes} min read
                     {p.draft && <span className="post-draft">Draft</span>}
@@ -46,6 +48,7 @@ export default function Blog() {
                       ))}
                     </div>
                   )}
+                  </div>
                 </Link>
               </li>
             ))}

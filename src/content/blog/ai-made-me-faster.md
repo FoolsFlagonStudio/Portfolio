@@ -3,6 +3,8 @@ title: AI Made Me Faster. It Didn't Make Me an Engineer.
 subtitle: How I went from avoiding AI for coding to using it every day, why I still haven't found "the best way" to use it, and a story about a coworker's fantasy football app that stuck with me.
 date: 2026-12-14
 tags: [ai, programming, career, productivity]
+cover: /images/blog/ai-made-me-faster-devto.png
+coverAlt: "AI made me faster. It didn't make me an engineer."
 shareImage: /images/blog/ai-made-me-faster.png
 ---
 
