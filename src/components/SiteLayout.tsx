@@ -6,6 +6,7 @@ import { site } from '../config/site';
 
 const links = [
   { to: '/work', label: 'Work' },
+  { to: '/blog', label: 'Blog' },
   { to: '/services', label: 'Services' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
@@ -73,6 +74,7 @@ export default function SiteLayout() {
             <a href={site.github} target="_blank" rel="noreferrer">
               GitHub
             </a>
+            <a href="/blog/rss.xml">RSS</a>
             {site.resumeUrl && <a href={site.resumeUrl}>Resume</a>}
           </div>
         </div>

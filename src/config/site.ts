@@ -1,5 +1,10 @@
+import { siteUrl } from './site-url.json';
+
 // Site-wide settings. Anything left as null is hidden on the site until you fill it in.
 export const site = {
+  // The live address, with no trailing slash. Set in site-url.json so the build
+  // step can read it too; used for blog canonical URLs, the RSS feed and the sitemap.
+  url: siteUrl,
   name: 'Fools Flagon',
   owner: 'Evan Roberts',
   tagline: 'Code · Design · Craft',

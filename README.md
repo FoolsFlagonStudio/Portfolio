@@ -29,6 +29,21 @@ npm run todos      # list every placeholder still on the site
 
 **Placeholders:** text still to write is wrapped in `<Todo>` and shows as a dashed gold box. `npm run todos` lists them all. Clear the list before launch.
 
+## Writing a blog post
+
+Posts are Markdown files in `src/content/blog/`. The file name is the address: `my-post.md` is published at `/blog/my-post`.
+
+1. Copy `src/content/blog/post-template.md`, which shows every formatting option, and rename it.
+2. Fill in the header block at the top (`title`, `date` and `subtitle`, plus optional `tags`, `cover` and `devto`).
+3. Leave `draft: true` while you write. Drafts show under `npm run dev` and never on the live site.
+4. Delete `draft: true` and push when it's ready.
+
+Images for posts go in `public/images/blog/`.
+
+The build (`scripts/build-blog.mjs`) also writes a static page per post with its own title, description and preview image, plus `/blog/rss.xml`, `/sitemap.xml` and `/robots.txt`. The live address used in those comes from `src/config/site-url.json`.
+
+**Dev.to:** in Dev.to, open Settings → Extensions → "Publishing to DEV Community from RSS", enter `https://<your domain>/blog/rss.xml`, and tick "Mark the RSS source as canonical URL by default". New posts arrive in Dev.to as drafts with the canonical URL pointing back here. Review them there and publish. Add the Dev.to link to the post's `devto` field to show a "Discuss on DEV" button.
+
 ## Adding a case study
 
 1. Copy `src/content/sofron.tsx`, change the content and chapters.

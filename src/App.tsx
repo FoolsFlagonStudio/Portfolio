@@ -5,6 +5,8 @@ import Home from './pages/Home';
 import Work from './pages/Work';
 import CaseStudyRoute from './pages/CaseStudyRoute';
 import Services from './pages/Services';
+import Blog from './pages/Blog';
+import BlogPost from './pages/BlogPost';
 import About from './pages/About';
 import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
@@ -31,6 +33,8 @@ export default function App() {
           <Route path="work" element={<Work />} />
           <Route path="work/:slug" element={<CaseStudyRoute />} />
           <Route path="services" element={<Services />} />
+          <Route path="blog" element={<Blog />} />
+          <Route path="blog/:slug" element={<BlogPost />} />
           <Route path="about" element={<About />} />
           <Route path="contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
