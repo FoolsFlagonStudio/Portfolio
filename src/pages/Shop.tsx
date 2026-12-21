@@ -46,7 +46,7 @@ export default function Shop() {
       <section className="home-hero shop-hero">
         <div className="shop-hero__text">
           <p className="eyebrow">Shop · Flagon Press</p>
-          <h1 className="display">Cards, sweatshirts and design tools for good company.</h1>
+          <h1 className="display">Cards, apparel and design tools for good company.</h1>
           <p className="lead">
             Flagon Press is the print shop of Fools Flagon. Pick something out for a friend, or keep it for yourself.
           </p>
