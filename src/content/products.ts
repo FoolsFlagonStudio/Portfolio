@@ -1,27 +1,38 @@
 import data from './products.json';
 
+export type StoreId = 'gumroad' | 'etsy';
+
 export interface Product {
   slug: string;
-  group: 'cards' | 'tools';
+  group: 'apparel' | 'cards' | 'tools';
   name: string;
   summary: string;
   /** Short spec line under the summary. */
   includes: string;
-  /** Whole US dollars. Keep it the same as the price on the store. */
+  /** US dollars. Keep it the same as the price on the store. */
   price: number;
+  /** Shows "From $...", for products whose price depends on the size. */
+  priceFrom?: boolean;
   image: string;
   alt: string;
-  /** Where the Buy button goes. */
-  url: string;
+  /** One Buy button per store. The first one listed is the main button. */
+  stores: Partial<Record<StoreId, string>>;
 }
 
 // The products live in JSON so scripts/build-blog.mjs can read them too.
 export const products = data as Product[];
 
 /** Sections of the Shop page, in order. A section with no products is hidden. */
-export const productGroups: { id: Product['group']; title: string }[] = [
-  { id: 'cards', title: 'Printable cards' },
-  { id: 'tools', title: 'Design tools' },
+export const productGroups: { id: Product['group']; title: string; note: string }[] = [
+  { id: 'apparel', title: 'Apparel', note: 'Printed to order and shipped to you.' },
+  { id: 'cards', title: 'Printable cards', note: 'Instant downloads. Print them at home or at a print shop.' },
+  { id: 'tools', title: 'Design tools', note: 'Instant downloads for your computer.' },
 ];
 
-export const storeUrl = 'https://flagonpress.gumroad.com';
+export const stores: Record<StoreId, { name: string; url: string }> = {
+  gumroad: { name: 'Gumroad', url: 'https://flagonpress.gumroad.com' },
+  etsy: { name: 'Etsy', url: 'https://flagonpress.etsy.com' },
+};
+
+export const formatPrice = (p: Product) =>
+  `${p.priceFrom ? 'From ' : ''}$${Number.isInteger(p.price) ? p.price : p.price.toFixed(2)}`;
