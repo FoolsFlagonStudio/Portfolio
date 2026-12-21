@@ -2,7 +2,7 @@
 // with the post's own title, description, canonical URL and preview image, plus the post
 // itself in the HTML, so search engines and link previews (LinkedIn, Slack, X) see the real
 // post without running JavaScript. It also writes the blog index page, an RSS feed for
-// Dev.to to import from, and a sitemap.
+// Dev.to to import from, the Shop page (so its link previews work too), and a sitemap.
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,6 +11,7 @@ import { formatDate, loadPosts } from '../src/blog/parse.js';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
 const postsDir = join(root, 'src/content/blog');
+const products = JSON.parse(readFileSync(join(root, 'src/content/products.json'), 'utf8'));
 const { siteUrl } = JSON.parse(readFileSync(join(root, 'src/config/site-url.json'), 'utf8'));
 
 const SITE_NAME = 'Fools Flagon';
@@ -20,7 +21,7 @@ const BLOG_DESCRIPTION =
   'Writing on building products end to end: design, engineering, and the things I learned the hard way.';
 const DEFAULT_IMAGE = '/images/fools-flagon-banner.png';
 // Pages besides the blog, for the sitemap. Add new pages and case studies here.
-const PAGES = ['/', '/work', '/work/victual', '/work/sofron', '/work/edgeforge', '/services', '/about', '/contact'];
+const PAGES = ['/', '/work', '/work/victual', '/work/sofron', '/work/edgeforge', '/shop', '/services', '/about', '/contact'];
 
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -123,6 +124,21 @@ write(
   }),
 );
 
+// The Shop page.
+write(
+  'shop/index.html',
+  page({
+    title: `Shop · ${SITE_NAME}`,
+    ogTitle: 'Flagon Press: cards and design tools',
+    description: 'Printable cards and design tools from Flagon Press, the print shop of Fools Flagon. Instant downloads.',
+    path: '/shop',
+    image: '/images/shop/share.jpg',
+    body: `<main class="container"><h1 class="display">Cards and design tools for good company.</h1><ul>${products
+      .map((p) => `<li><a href="${esc(p.url)}">${esc(p.name)}</a>, $${p.price}. ${esc(p.summary)}</li>`)
+      .join('')}</ul></main>`,
+  }),
+);
+
 // RSS, with the full post so Dev.to can import it.
 const items = posts
   .map(
@@ -165,4 +181,4 @@ write(
 );
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`);
 
-console.log(`Blog: ${posts.length} post${posts.length === 1 ? '' : 's'} built, plus /blog, rss.xml and sitemap.xml`);
+console.log(`Blog: ${posts.length} post${posts.length === 1 ? '' : 's'} built, plus /blog, /shop, rss.xml and sitemap.xml`);

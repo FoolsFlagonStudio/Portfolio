@@ -7,6 +7,7 @@ import { site } from '../config/site';
 const links = [
   { to: '/work', label: 'Work' },
   { to: '/blog', label: 'Blog' },
+  { to: '/shop', label: 'Shop' },
   { to: '/services', label: 'Services' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
