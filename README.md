@@ -21,6 +21,7 @@ npm run todos      # list every placeholder still on the site
 | Demo and store links | `src/content/links.ts` |
 | Project cards (Home + Work) | `src/content/projects.ts` |
 | Case studies | `src/content/victual.tsx`, `src/content/sofron.tsx` |
+| Shop products | `src/content/products.json` |
 | Services | `src/content/services.ts` |
 | Brand colors (Ant Design theme) | `src/theme.ts`, `src/styles/global.css` |
 | Images | `public/images/...` |
@@ -43,6 +44,12 @@ Images for posts go in `public/images/blog/`.
 The build (`scripts/build-blog.mjs`) also writes a static page per post with its own title, description and preview image, plus `/blog/rss.xml`, `/sitemap.xml` and `/robots.txt`. The live address used in those comes from `src/config/site-url.json`.
 
 **Dev.to:** in Dev.to, open Settings → Extensions → "Publishing to DEV Community from RSS", enter `https://<your domain>/blog/rss.xml`, and tick "Mark the RSS source as canonical URL by default". New posts arrive in Dev.to as drafts with the canonical URL pointing back here. Review them there and publish. Add the Dev.to link to the post's `devto` field to show a "Discuss on DEV" button.
+
+## Adding a shop product
+
+1. Put a 4:3 cover image in `public/images/shop/` (1200x900 WebP works well).
+2. Add an entry to `src/content/products.json`. `group` is `cards` or `tools`; add new sections in `src/content/products.ts`.
+3. Checkout happens on Gumroad, so `url` is the product's Gumroad link. The price here is typed in by hand: when it changes on Gumroad, change it here too.
 
 ## Adding a case study
 

@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "birthday-cards",
+    "group": "cards",
+    "name": "Elegant Birthday Cards",
+    "summary": "Three grown-up birthday cards. Print tonight, give tomorrow.",
+    "includes": "3 designs · 5x7 · print or send as an e-card",
+    "price": 9,
+    "image": "/images/shop/birthday-cards.webp",
+    "alt": "Three birthday cards: Cheers, Aged to Perfection and Make a Wish",
+    "url": "https://flagonpress.gumroad.com/l/birthday-cards"
+  },
+  {
+    "slug": "valentine-bundle",
+    "group": "cards",
+    "name": "Valentine's + Galentine's Bundle",
+    "summary": "One download for your partner and your friends: all four Low-Key Love cards plus the Galentine's trio. Saves $2.",
+    "includes": "7 designs · 5x7 · print or send as an e-card",
+    "price": 14,
+    "image": "/images/shop/valentine-bundle.webp",
+    "alt": "All seven Valentine's and Galentine's cards laid out together",
+    "url": "https://flagonpress.gumroad.com/l/valentine-bundle"
+  },
+  {
+    "slug": "low-key-love",
+    "group": "cards",
+    "name": "Low-Key Love Valentines",
+    "summary": "Slightly dry Valentine's cards for people who'd rather share fries than roses.",
+    "includes": "4 designs · 5x7 · print or send as an e-card",
+    "price": 9,
+    "image": "/images/shop/low-key-love.webp",
+    "alt": "Four Valentine's cards, including I like you more than most people and I'd share my fries with you",
+    "url": "https://flagonpress.gumroad.com/l/low-key-love"
+  },
+  {
+    "slug": "galentines-cards",
+    "group": "cards",
+    "name": "Galentine's Card Trio",
+    "summary": "For your best friend, your emergency contact and the best part of your group chat.",
+    "includes": "3 designs · 5x7 · print or send as an e-card",
+    "price": 7,
+    "image": "/images/shop/galentines-cards.webp",
+    "alt": "Three Galentine's cards: Here's to us, My person and The best part of my group chat",
+    "url": "https://flagonpress.gumroad.com/l/galentines-cards"
+  },
+  {
+    "slug": "type-lab",
+    "group": "tools",
+    "name": "Type Lab",
+    "summary": "Bend, stack, extrude and repeat any words into retro type art, then export a transparent PNG or a vector SVG. It runs in your computer's browser, works offline, and covers commercial use.",
+    "includes": "12 warps · 12 repeats · 40 ready-made looks",
+    "price": 14,
+    "image": "/images/shop/type-lab.webp",
+    "alt": "Twelve Type Lab lettering samples, including a wavy echo, a circle badge and a 3D extrude",
+    "url": "https://flagonpress.gumroad.com/l/type-lab"
+  }
+]
