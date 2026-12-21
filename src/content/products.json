@@ -14,6 +14,20 @@
     }
   },
   {
+    "slug": "mimic-rescue-boxy-tee",
+    "group": "apparel",
+    "name": "Mimic Rescue Society Boxy Tee",
+    "summary": "The same rescue mission in a boxy tee. Small badge on the chest, full seal across the back, and room to roll for initiative.",
+    "includes": "Comfort Colors · boxy fit · plus shipping",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/mimic-rescue-boxy-tee.webp",
+    "alt": "Mimic Rescue Society boxy tee, showing the large seal printed on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4645797932"
+    }
+  },
+  {
     "slug": "birthday-cards",
     "group": "cards",
     "name": "Elegant Birthday Cards",
