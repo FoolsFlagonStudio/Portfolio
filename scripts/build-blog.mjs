@@ -129,12 +129,12 @@ write(
   'shop/index.html',
   page({
     title: `Shop · ${SITE_NAME}`,
-    ogTitle: 'Flagon Press: cards and design tools',
-    description: 'Printable cards and design tools from Flagon Press, the print shop of Fools Flagon. Instant downloads.',
+    ogTitle: 'Flagon Press: cards, sweatshirts and design tools',
+    description: 'Printable cards, sweatshirts and design tools from Flagon Press, the print shop of Fools Flagon.',
     path: '/shop',
     image: '/images/shop/share.jpg',
-    body: `<main class="container"><h1 class="display">Cards and design tools for good company.</h1><ul>${products
-      .map((p) => `<li><a href="${esc(p.url)}">${esc(p.name)}</a>, $${p.price}. ${esc(p.summary)}</li>`)
+    body: `<main class="container"><h1 class="display">Cards, sweatshirts and design tools for good company.</h1><ul>${products
+      .map((p) => `<li><a href="${esc(Object.values(p.stores)[0])}">${esc(p.name)}</a>, ${p.priceFrom ? 'from ' : ''}$${p.price}. ${esc(p.summary)}</li>`)
       .join('')}</ul></main>`,
   }),
 );

@@ -1,5 +1,19 @@
 [
   {
+    "slug": "mimic-rescue-sweatshirt",
+    "group": "apparel",
+    "name": "Mimic Rescue Society Sweatshirt",
+    "summary": "No chest left behind. A crewneck for the adventurer who thinks every mimic deserves a loving home, with a small badge on the chest and the full seal across the back.",
+    "includes": "5 colors · S to 5XL · plus shipping",
+    "price": 42.99,
+    "priceFrom": true,
+    "image": "/images/shop/mimic-rescue-sweatshirt.webp",
+    "alt": "Mimic Rescue Society sweatshirt, showing the large seal printed on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4645785392"
+    }
+  },
+  {
     "slug": "birthday-cards",
     "group": "cards",
     "name": "Elegant Birthday Cards",
@@ -8,7 +22,9 @@
     "price": 9,
     "image": "/images/shop/birthday-cards.webp",
     "alt": "Three birthday cards: Cheers, Aged to Perfection and Make a Wish",
-    "url": "https://flagonpress.gumroad.com/l/birthday-cards"
+    "stores": {
+      "gumroad": "https://flagonpress.gumroad.com/l/birthday-cards"
+    }
   },
   {
     "slug": "valentine-bundle",
@@ -19,7 +35,9 @@
     "price": 14,
     "image": "/images/shop/valentine-bundle.webp",
     "alt": "All seven Valentine's and Galentine's cards laid out together",
-    "url": "https://flagonpress.gumroad.com/l/valentine-bundle"
+    "stores": {
+      "gumroad": "https://flagonpress.gumroad.com/l/valentine-bundle"
+    }
   },
   {
     "slug": "low-key-love",
@@ -30,7 +48,9 @@
     "price": 9,
     "image": "/images/shop/low-key-love.webp",
     "alt": "Four Valentine's cards, including I like you more than most people and I'd share my fries with you",
-    "url": "https://flagonpress.gumroad.com/l/low-key-love"
+    "stores": {
+      "gumroad": "https://flagonpress.gumroad.com/l/low-key-love"
+    }
   },
   {
     "slug": "galentines-cards",
@@ -41,7 +61,9 @@
     "price": 7,
     "image": "/images/shop/galentines-cards.webp",
     "alt": "Three Galentine's cards: Here's to us, My person and The best part of my group chat",
-    "url": "https://flagonpress.gumroad.com/l/galentines-cards"
+    "stores": {
+      "gumroad": "https://flagonpress.gumroad.com/l/galentines-cards"
+    }
   },
   {
     "slug": "type-lab",
@@ -52,6 +74,8 @@
     "price": 14,
     "image": "/images/shop/type-lab.webp",
     "alt": "Twelve Type Lab lettering samples, including a wavy echo, a circle badge and a 3D extrude",
-    "url": "https://flagonpress.gumroad.com/l/type-lab"
+    "stores": {
+      "gumroad": "https://flagonpress.gumroad.com/l/type-lab"
+    }
   }
 ]

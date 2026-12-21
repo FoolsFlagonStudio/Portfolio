@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Button } from 'antd';
 import { ButtonLink, CtaPanel, SectionHead, Shot } from '../components/bits';
-import { productGroups, products, storeUrl, type Product } from '../content/products';
+import { formatPrice, productGroups, products, stores, type Product, type StoreId } from '../content/products';
 
 function ProductCard({ p, wide }: { p: Product; wide?: boolean }) {
   return (
@@ -14,17 +14,22 @@ function ProductCard({ p, wide }: { p: Product; wide?: boolean }) {
         <p className="muted">{p.summary}</p>
         <p className="product-card__includes">{p.includes}</p>
         <div className="product-card__buy">
-          <span className="product-card__price">${p.price}</span>
-          <Button
-            href={p.url}
-            target="_blank"
-            rel="noreferrer"
-            type="primary"
-            shape="round"
-            aria-label={`Buy on Gumroad: ${p.name}`}
-          >
-            Buy on Gumroad
-          </Button>
+          <span className="product-card__price">{formatPrice(p)}</span>
+          <div className="product-card__stores">
+            {(Object.entries(p.stores) as [StoreId, string][]).map(([id, url], i) => (
+              <Button
+                key={id}
+                href={url}
+                target="_blank"
+                rel="noreferrer"
+                type={i === 0 ? 'primary' : 'default'}
+                shape="round"
+                aria-label={`Buy on ${stores[id].name}: ${p.name}`}
+              >
+                Buy on {stores[id].name}
+              </Button>
+            ))}
+          </div>
         </div>
       </div>
     </article>
@@ -41,10 +46,9 @@ export default function Shop() {
       <section className="home-hero shop-hero">
         <div className="shop-hero__text">
           <p className="eyebrow">Shop · Flagon Press</p>
-          <h1 className="display">Cards and design tools for good company.</h1>
+          <h1 className="display">Cards, sweatshirts and design tools for good company.</h1>
           <p className="lead">
-            Flagon Press is the print shop of Fools Flagon. Everything here is a digital download, so it's yours as
-            soon as you check out.
+            Flagon Press is the print shop of Fools Flagon. Pick something out for a friend, or keep it for yourself.
           </p>
         </div>
         <img className="shop-hero__logo" src="/images/shop/flagon-press.webp" alt="Flagon Press" width={600} height={600} />
@@ -56,6 +60,7 @@ export default function Shop() {
         return (
           <section key={g.id} className="section" aria-labelledby={`${g.id}-h`}>
             <SectionHead id={`${g.id}-h`} title={g.title} />
+            <p className="muted shop-note">{g.note}</p>
             <div className="product-grid">
               {items.map((p) => (
                 <ProductCard key={p.slug} p={p} wide={items.length === 1} />
@@ -68,12 +73,13 @@ export default function Shop() {
       <section className="section">
         <CtaPanel
           title="Question before you buy?"
-          text="Checkout and downloads run through Gumroad. For anything about the products, just ask."
+          text="Each Buy button opens the store that handles checkout. For anything about the products, just ask."
         >
           <ButtonLink to="/contact" primary>
             Get in touch
           </ButtonLink>
-          <ButtonLink to={storeUrl}>Visit the Gumroad store</ButtonLink>
+          <ButtonLink to={stores.etsy.url}>Etsy store</ButtonLink>
+          <ButtonLink to={stores.gumroad.url}>Gumroad store</ButtonLink>
         </CtaPanel>
       </section>
     </div>

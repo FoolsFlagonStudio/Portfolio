@@ -458,6 +458,8 @@ a.project-card:hover { border-color: var(--gold); transform: translateY(-3px); c
 .product-card__body p { margin: 0; }
 .product-card__includes { font-size: 14px; color: var(--text-faint); }
 .product-card__buy { margin-top: auto; padding-top: 14px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.product-card__stores { display: flex; flex-wrap: wrap; gap: 10px; }
+.shop-note { margin: -8px 0 24px; }
 .product-card__price { font-family: var(--font-display); font-weight: 700; font-size: 30px; line-height: 1; color: var(--gold); }
 @media (min-width: 761px) {
   .product-grid { grid-template-columns: 1fr 1fr; }
