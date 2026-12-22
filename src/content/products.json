@@ -98,6 +98,20 @@
     }
   },
   {
+    "slug": "mimic-rescue-mug",
+    "group": "mugs",
+    "name": "Mimic Rescue Society Mug",
+    "summary": "No chest left behind, and no coffee either. The full rescue society seal on a white mug.",
+    "includes": "Ceramic · plus shipping",
+    "price": 14.99,
+    "priceFrom": true,
+    "image": "/images/shop/mimic-rescue-mug.webp",
+    "alt": "White mug of coffee with the Mimic Rescue Society seal",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4645823279"
+    }
+  },
+  {
     "slug": "guild-mug",
     "group": "mugs",
     "name": "Guild of Questionable Decisions Mug",
