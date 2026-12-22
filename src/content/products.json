@@ -28,6 +28,34 @@
     }
   },
   {
+    "slug": "guild-crewneck",
+    "group": "apparel",
+    "name": "Guild of Questionable Decisions Crewneck",
+    "summary": "Est. session zero. Official wear for parties that split up anyway, with a small crest on the front and the full guild crest across the back.",
+    "includes": "Crewneck sweatshirt · plus shipping",
+    "price": 42.99,
+    "priceFrom": true,
+    "image": "/images/shop/guild-crewneck.webp",
+    "alt": "Sand crewneck with the large Guild of Questionable Decisions crest on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646601035"
+    }
+  },
+  {
+    "slug": "guild-tee",
+    "group": "apparel",
+    "name": "Guild of Questionable Decisions Tee",
+    "summary": "Members roll at disadvantage. Small crest on the front, full guild crest on the back.",
+    "includes": "Comfort Colors · plus shipping",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/guild-tee.webp",
+    "alt": "Black tee with the large Guild of Questionable Decisions crest on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646594496"
+    }
+  },
+  {
     "slug": "embroidered-mimic-tee",
     "group": "apparel",
     "name": "Embroidered Mimic Tee",
@@ -67,6 +95,20 @@
     "alt": "Folded dark gray tee embroidered with a small potion flask with a heart inside",
     "stores": {
       "etsy": "https://www.etsy.com/listing/4646582942"
+    }
+  },
+  {
+    "slug": "guild-mug",
+    "group": "mugs",
+    "name": "Guild of Questionable Decisions Mug",
+    "summary": "Coffee first, then the plan nobody agreed to. The full guild crest on a white mug.",
+    "includes": "Ceramic · plus shipping",
+    "price": 14.99,
+    "priceFrom": true,
+    "image": "/images/shop/guild-mug.webp",
+    "alt": "White mug of coffee with the Guild of Questionable Decisions crest",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646594868"
     }
   },
   {
