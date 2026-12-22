@@ -48,7 +48,7 @@ The build (`scripts/build-blog.mjs`) also writes a static page per post with its
 ## Adding a shop product
 
 1. Put a 4:3 cover image in `public/images/shop/` (1200x900 WebP works well).
-2. Add an entry to `src/content/products.json`. `group` is `apparel`, `cards` or `tools`; add new sections in `src/content/products.ts`.
+2. Add an entry to `src/content/products.json`. `group` is `apparel`, `mugs`, `cards` or `tools`; add new sections in `src/content/products.ts`.
 3. `stores` holds the product's link on each store (`gumroad`, `etsy`). Each one gets a Buy button, and the first is the main one.
 4. The price is typed in by hand: when it changes on the store, change it here too. Add `"priceFrom": true` to show "From $42.99" when the price depends on the size.
 

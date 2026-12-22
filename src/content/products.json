@@ -28,6 +28,104 @@
     }
   },
   {
+    "slug": "guild-crewneck",
+    "group": "apparel",
+    "name": "Guild of Questionable Decisions Crewneck",
+    "summary": "Est. session zero. Official wear for parties that split up anyway, with a small crest on the front and the full guild crest across the back.",
+    "includes": "Crewneck sweatshirt · plus shipping",
+    "price": 42.99,
+    "priceFrom": true,
+    "image": "/images/shop/guild-crewneck.webp",
+    "alt": "Sand crewneck with the large Guild of Questionable Decisions crest on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646601035"
+    }
+  },
+  {
+    "slug": "guild-tee",
+    "group": "apparel",
+    "name": "Guild of Questionable Decisions Tee",
+    "summary": "Members roll at disadvantage. Small crest on the front, full guild crest on the back.",
+    "includes": "Comfort Colors · plus shipping",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/guild-tee.webp",
+    "alt": "Black tee with the large Guild of Questionable Decisions crest on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646594496"
+    }
+  },
+  {
+    "slug": "embroidered-mimic-tee",
+    "group": "apparel",
+    "name": "Embroidered Mimic Tee",
+    "summary": "A tiny treasure chest stitched on the chest, with a heart for a latch and its tongue hanging out. It only bites a little.",
+    "includes": "Embroidered · Comfort Colors · plus shipping",
+    "price": 36.99,
+    "priceFrom": true,
+    "image": "/images/shop/embroidered-mimic-tee.webp",
+    "alt": "Folded dark gray tee embroidered with a small treasure chest with a heart latch and an orange tongue",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646585868"
+    }
+  },
+  {
+    "slug": "embroidered-nat-1-tee",
+    "group": "apparel",
+    "name": "Embroidered Nat 1 Tee",
+    "summary": "For the unluckiest roller at the table. A stitched twenty-sided die that always lands on 1.",
+    "includes": "Embroidered · Comfort Colors · plus shipping",
+    "price": 36.99,
+    "priceFrom": true,
+    "image": "/images/shop/embroidered-nat-1-tee.webp",
+    "alt": "Folded dark gray tee embroidered with a small twenty-sided die showing a 1",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646583876"
+    }
+  },
+  {
+    "slug": "embroidered-healing-potion-tee",
+    "group": "apparel",
+    "name": "Embroidered Healing Potion Tee",
+    "summary": "A little corked flask with a heart in it, for whoever keeps the party on its feet.",
+    "includes": "Embroidered · Comfort Colors · plus shipping",
+    "price": 36.99,
+    "priceFrom": true,
+    "image": "/images/shop/embroidered-healing-potion-tee.webp",
+    "alt": "Folded dark gray tee embroidered with a small potion flask with a heart inside",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646582942"
+    }
+  },
+  {
+    "slug": "mimic-rescue-mug",
+    "group": "mugs",
+    "name": "Mimic Rescue Society Mug",
+    "summary": "No chest left behind, and no coffee either. The full rescue society seal on a white mug.",
+    "includes": "Ceramic · plus shipping",
+    "price": 14.99,
+    "priceFrom": true,
+    "image": "/images/shop/mimic-rescue-mug.webp",
+    "alt": "White mug of coffee with the Mimic Rescue Society seal",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4645823279"
+    }
+  },
+  {
+    "slug": "guild-mug",
+    "group": "mugs",
+    "name": "Guild of Questionable Decisions Mug",
+    "summary": "Coffee first, then the plan nobody agreed to. The full guild crest on a white mug.",
+    "includes": "Ceramic · plus shipping",
+    "price": 14.99,
+    "priceFrom": true,
+    "image": "/images/shop/guild-mug.webp",
+    "alt": "White mug of coffee with the Guild of Questionable Decisions crest",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646594868"
+    }
+  },
+  {
     "slug": "birthday-cards",
     "group": "cards",
     "name": "Elegant Birthday Cards",
