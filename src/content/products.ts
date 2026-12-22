@@ -24,7 +24,7 @@ export const products = data as Product[];
 
 /** Sections of the Shop page, in order. A section with no products is hidden. */
 export const productGroups: { id: Product['group']; title: string; note: string }[] = [
-  { id: 'apparel', title: 'Apparel', note: 'Printed to order and shipped to you.' },
+  { id: 'apparel', title: 'Apparel', note: 'Made to order and shipped to you.' },
   { id: 'cards', title: 'Printable cards', note: 'Instant downloads. Print them at home or at a print shop.' },
   { id: 'tools', title: 'Design tools', note: 'Instant downloads for your computer.' },
 ];

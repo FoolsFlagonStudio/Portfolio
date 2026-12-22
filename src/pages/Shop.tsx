@@ -62,8 +62,9 @@ export default function Shop() {
             <SectionHead id={`${g.id}-h`} title={g.title} />
             <p className="muted shop-note">{g.note}</p>
             <div className="product-grid">
-              {items.map((p) => (
-                <ProductCard key={p.slug} p={p} wide={items.length === 1} />
+              {/* An odd one out fills the last row. */}
+              {items.map((p, i) => (
+                <ProductCard key={p.slug} p={p} wide={i === items.length - 1 && i % 2 === 0} />
               ))}
             </div>
           </section>
