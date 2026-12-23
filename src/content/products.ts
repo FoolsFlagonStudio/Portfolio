@@ -6,8 +6,9 @@ export interface Product {
   slug: string;
   group: 'apparel' | 'mugs' | 'cards' | 'tools';
   name: string;
+  /** A sentence or two for search engines. The cards on the page don't show it. */
   summary: string;
-  /** Short spec line under the summary. */
+  /** Short spec line on the card. */
   includes: string;
   /** US dollars. Keep it the same as the price on the store. */
   price: number;
@@ -24,8 +25,8 @@ export const products = data as Product[];
 
 /** Sections of the Shop page, in order. A section with no products is hidden. */
 export const productGroups: { id: Product['group']; title: string; note: string }[] = [
-  { id: 'apparel', title: 'Apparel', note: 'Made to order and shipped to you.' },
-  { id: 'mugs', title: 'Mugs', note: 'Made to order and shipped to you.' },
+  { id: 'apparel', title: 'Apparel', note: 'Made to order. Shipping is added at checkout.' },
+  { id: 'mugs', title: 'Mugs', note: 'Made to order. Shipping is added at checkout.' },
   { id: 'cards', title: 'Printable cards', note: 'Instant downloads. Print them at home or at a print shop.' },
   { id: 'tools', title: 'Design tools', note: 'Instant downloads for your computer.' },
 ];

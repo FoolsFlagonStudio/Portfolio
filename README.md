@@ -52,6 +52,8 @@ The build (`scripts/build-blog.mjs`) also writes a static page per post with its
 3. `stores` holds the product's link on each store (`gumroad`, `etsy`). Each one gets a Buy button, and the first is the main one.
 4. The price is typed in by hand: when it changes on the store, change it here too. Add `"priceFrom": true` to show "From $42.99" when the price depends on the size.
 
+The page shows the first 8 products of each section, with a button to see the rest, so put the ones you want seen first at the top of their section. `/shop?type=mugs` links straight to one category.
+
 ## Adding a case study
 
 1. Copy `src/content/sofron.tsx`, change the content and chapters.
