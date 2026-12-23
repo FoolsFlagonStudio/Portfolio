@@ -1,5 +1,61 @@
 [
   {
+    "slug": "trust-no-chest-crewneck",
+    "group": "apparel",
+    "name": "Trust No Chest Crewneck",
+    "summary": "Perception check first, always. A crewneck for anyone who has lost a hand to the loot, with a toothy treasure chest across the back.",
+    "includes": "Front mark · back print",
+    "price": 42.99,
+    "priceFrom": true,
+    "image": "/images/shop/trust-no-chest-crewneck.webp",
+    "alt": "Black crewneck with a toothy treasure chest and the words Trust No Chest on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4647353916"
+    }
+  },
+  {
+    "slug": "trust-no-chest-tee",
+    "group": "apparel",
+    "name": "Trust No Chest Tee",
+    "summary": "Perception check first, always. The same toothy treasure chest across the back of a tee.",
+    "includes": "Front mark · back print",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/trust-no-chest-tee.webp",
+    "alt": "Navy tee with a toothy treasure chest and the words Trust No Chest on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4647363119"
+    }
+  },
+  {
+    "slug": "roll-for-initiative-crewneck",
+    "group": "apparel",
+    "name": "Roll for Initiative Crewneck",
+    "summary": "Turn order is final, no takebacks. A crewneck with a big twenty-sided die across the back.",
+    "includes": "Front mark · back print",
+    "price": 42.99,
+    "priceFrom": true,
+    "image": "/images/shop/roll-for-initiative-crewneck.webp",
+    "alt": "Sand crewneck with the words Roll for Initiative over a red twenty-sided die on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4647374137"
+    }
+  },
+  {
+    "slug": "roll-for-initiative-tee",
+    "group": "apparel",
+    "name": "Roll for Initiative Tee",
+    "summary": "Turn order is final, no takebacks. A tee with a big twenty-sided die across the back.",
+    "includes": "Front mark · back print",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/roll-for-initiative-tee.webp",
+    "alt": "Green tee with the words Roll for Initiative over a red twenty-sided die on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4647374771"
+    }
+  },
+  {
     "slug": "mimic-rescue-sweatshirt",
     "group": "apparel",
     "name": "Mimic Rescue Society Sweatshirt",
@@ -36,23 +92,9 @@
     "price": 42.99,
     "priceFrom": true,
     "image": "/images/shop/guild-crewneck.webp",
-    "alt": "Sand crewneck with the large Guild of Questionable Decisions crest on the back",
+    "alt": "Gray crewneck with the large Guild of Questionable Decisions crest on the back",
     "stores": {
       "etsy": "https://www.etsy.com/listing/4646601035"
-    }
-  },
-  {
-    "slug": "guild-tee",
-    "group": "apparel",
-    "name": "Guild of Questionable Decisions Tee",
-    "summary": "Members roll at disadvantage. Small crest on the front, full guild crest on the back.",
-    "includes": "Comfort Colors · back print",
-    "price": 29.99,
-    "priceFrom": true,
-    "image": "/images/shop/guild-tee.webp",
-    "alt": "Black tee with the large Guild of Questionable Decisions crest on the back",
-    "stores": {
-      "etsy": "https://www.etsy.com/listing/4646594496"
     }
   },
   {
@@ -67,6 +109,20 @@
     "alt": "Folded dark gray tee embroidered with a small treasure chest with a heart latch and an orange tongue",
     "stores": {
       "etsy": "https://www.etsy.com/listing/4646585868"
+    }
+  },
+  {
+    "slug": "guild-tee",
+    "group": "apparel",
+    "name": "Guild of Questionable Decisions Tee",
+    "summary": "Members roll at disadvantage. Small crest on the front, full guild crest on the back.",
+    "includes": "Comfort Colors · back print",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/guild-tee.webp",
+    "alt": "Black tee with the large Guild of Questionable Decisions crest on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646594496"
     }
   },
   {
@@ -98,6 +154,34 @@
     }
   },
   {
+    "slug": "trust-no-chest-mug",
+    "group": "mugs",
+    "name": "Trust No Chest Mug",
+    "summary": "Perception check first, coffee second. A toothy treasure chest on a white mug.",
+    "includes": "White ceramic",
+    "price": 14.99,
+    "priceFrom": true,
+    "image": "/images/shop/trust-no-chest-mug.webp",
+    "alt": "White mug of coffee with a toothy treasure chest and the words Trust No Chest",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4647363593"
+    }
+  },
+  {
+    "slug": "roll-for-initiative-mug",
+    "group": "mugs",
+    "name": "Roll for Initiative Mug",
+    "summary": "Turn order is final, and coffee goes first. A big twenty-sided die on a white mug.",
+    "includes": "White ceramic",
+    "price": 14.99,
+    "priceFrom": true,
+    "image": "/images/shop/roll-for-initiative-mug.webp",
+    "alt": "White mug with the words Roll for Initiative over a red twenty-sided die",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4647362104"
+    }
+  },
+  {
     "slug": "mimic-rescue-mug",
     "group": "mugs",
     "name": "Mimic Rescue Society Mug",
@@ -120,7 +204,7 @@
     "price": 14.99,
     "priceFrom": true,
     "image": "/images/shop/guild-mug.webp",
-    "alt": "White mug of coffee with the Guild of Questionable Decisions crest",
+    "alt": "White mug with the Guild of Questionable Decisions crest",
     "stores": {
       "etsy": "https://www.etsy.com/listing/4646594868"
     }
