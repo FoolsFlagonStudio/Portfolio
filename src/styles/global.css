@@ -495,7 +495,7 @@ a.project-card:hover { border-color: var(--gold); transform: translateY(-3px); c
 .product-card__cover img { height: 100%; object-fit: cover; }
 .product-card__body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
 .product-card__body p { margin: 0; }
-.product-card__title { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 18px; line-height: 1.25; }
+.product-card__title { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 18px; line-height: 1.25; font-variant-numeric: lining-nums; }
 .product-card__includes { font-size: 13px; line-height: 1.4; color: var(--text-faint); }
 .product-card__body .product-card__price { margin-top: auto; padding-top: 6px; font-weight: 600; font-size: 17px; color: var(--gold); }
 .product-card__stores { display: flex; gap: 8px; margin-top: 4px; }

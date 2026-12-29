@@ -1,16 +1,58 @@
 [
   {
-    "slug": "trust-no-chest-crewneck",
+    "slug": "crit-happens-crewneck",
     "group": "apparel",
-    "name": "Trust No Chest Crewneck",
-    "summary": "Perception check first, always. A crewneck for anyone who has lost a hand to the loot, with a toothy treasure chest across the back.",
+    "name": "Crit Happens Crewneck",
+    "summary": "Natural twenty, eventually. A big Crit Happens print under a twenty-sided die, across the back of a crewneck.",
     "includes": "Front mark · back print",
     "price": 42.99,
     "priceFrom": true,
-    "image": "/images/shop/trust-no-chest-crewneck.webp",
-    "alt": "Black crewneck with a toothy treasure chest and the words Trust No Chest on the back",
+    "image": "/images/shop/crit-happens-crewneck.webp",
+    "alt": "Black crewneck with a twenty-sided die showing 20 and the words Crit Happens on the back",
     "stores": {
-      "etsy": "https://www.etsy.com/listing/4647353916"
+      "etsy": "https://www.etsy.com/listing/4651388934"
+    }
+  },
+  {
+    "slug": "my-dice-are-cursed-tee",
+    "group": "apparel",
+    "name": "My Dice Are Cursed Tee",
+    "summary": "Four 1s in a row is not a sample size issue. Gothic lettering over a twenty-sided die that landed on 1, across the back of a tee.",
+    "includes": "Front mark · back print",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/my-dice-are-cursed-tee.webp",
+    "alt": "Ivory tee with the words My Dice Are Cursed over a red twenty-sided die showing 1 on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651406451"
+    }
+  },
+  {
+    "slug": "healing-potion-crewneck",
+    "group": "apparel",
+    "name": "Healing Potion (It's Soup) Crewneck",
+    "summary": "Heals 2d4 + feelings. Rarity: grandma's recipe. An item card for the most useful potion there is, across the back of a crewneck.",
+    "includes": "Front mark · back print",
+    "price": 42.99,
+    "priceFrom": true,
+    "image": "/images/shop/healing-potion-crewneck.webp",
+    "alt": "Sand crewneck with an item card reading Healing Potion, it's soup on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651419069"
+    }
+  },
+  {
+    "slug": "rolled-a-1-on-adulting-tee",
+    "group": "apparel",
+    "name": "I Rolled a 1 on Adulting Tee",
+    "summary": "Taxes: failed. Laundry: failed. Emails: failed. A twenty-sided die showing the only number it knows, across the back of a tee.",
+    "includes": "Front mark · back print",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/rolled-a-1-on-adulting-tee.webp",
+    "alt": "Black tee with a twenty-sided die showing 1 and the words I Rolled a 1 on Adulting on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651410592"
     }
   },
   {
@@ -39,34 +81,6 @@
     "alt": "Sand crewneck with the words Roll for Initiative over a red twenty-sided die on the back",
     "stores": {
       "etsy": "https://www.etsy.com/listing/4647374137"
-    }
-  },
-  {
-    "slug": "roll-for-initiative-tee",
-    "group": "apparel",
-    "name": "Roll for Initiative Tee",
-    "summary": "Turn order is final, no takebacks. A tee with a big twenty-sided die across the back.",
-    "includes": "Front mark · back print",
-    "price": 29.99,
-    "priceFrom": true,
-    "image": "/images/shop/roll-for-initiative-tee.webp",
-    "alt": "Green tee with the words Roll for Initiative over a red twenty-sided die on the back",
-    "stores": {
-      "etsy": "https://www.etsy.com/listing/4647374771"
-    }
-  },
-  {
-    "slug": "mimic-rescue-sweatshirt",
-    "group": "apparel",
-    "name": "Mimic Rescue Society Sweatshirt",
-    "summary": "No chest left behind. A crewneck for the adventurer who thinks every mimic deserves a loving home, with a small badge on the chest and the full seal across the back.",
-    "includes": "5 colors · S to 5XL",
-    "price": 42.99,
-    "priceFrom": true,
-    "image": "/images/shop/mimic-rescue-sweatshirt.webp",
-    "alt": "Mimic Rescue Society sweatshirt, showing the large seal printed on the back",
-    "stores": {
-      "etsy": "https://www.etsy.com/listing/4645785392"
     }
   },
   {
@@ -112,20 +126,6 @@
     }
   },
   {
-    "slug": "guild-tee",
-    "group": "apparel",
-    "name": "Guild of Questionable Decisions Tee",
-    "summary": "Members roll at disadvantage. Small crest on the front, full guild crest on the back.",
-    "includes": "Comfort Colors · back print",
-    "price": 29.99,
-    "priceFrom": true,
-    "image": "/images/shop/guild-tee.webp",
-    "alt": "Black tee with the large Guild of Questionable Decisions crest on the back",
-    "stores": {
-      "etsy": "https://www.etsy.com/listing/4646594496"
-    }
-  },
-  {
     "slug": "embroidered-nat-1-tee",
     "group": "apparel",
     "name": "Embroidered Nat 1 Tee",
@@ -151,6 +151,174 @@
     "alt": "Folded dark gray tee embroidered with a small potion flask with a heart inside",
     "stores": {
       "etsy": "https://www.etsy.com/listing/4646582942"
+    }
+  },
+  {
+    "slug": "crit-happens-tee",
+    "group": "apparel",
+    "name": "Crit Happens Tee",
+    "summary": "Natural twenty, eventually. A big Crit Happens print under a twenty-sided die, across the back of a tee.",
+    "includes": "Front mark · back print",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/crit-happens-tee.webp",
+    "alt": "Green tee with a twenty-sided die showing 20 and the words Crit Happens on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651395555"
+    }
+  },
+  {
+    "slug": "my-dice-are-cursed-crewneck",
+    "group": "apparel",
+    "name": "My Dice Are Cursed Crewneck",
+    "summary": "Four 1s in a row is not a sample size issue. Gothic lettering over a twenty-sided die that landed on 1, across the back of a crewneck.",
+    "includes": "Front mark · back print",
+    "price": 42.99,
+    "priceFrom": true,
+    "image": "/images/shop/my-dice-are-cursed-crewneck.webp",
+    "alt": "Black crewneck with the words My Dice Are Cursed over a red twenty-sided die showing 1 on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651396266"
+    }
+  },
+  {
+    "slug": "healing-potion-tee",
+    "group": "apparel",
+    "name": "Healing Potion (It's Soup) Tee",
+    "summary": "Heals 2d4 + feelings. Rarity: grandma's recipe. An item card for the most useful potion there is, across the back of a tee.",
+    "includes": "Front mark · back print",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/healing-potion-tee.webp",
+    "alt": "Black tee with an item card reading Healing Potion, it's soup on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651410882"
+    }
+  },
+  {
+    "slug": "rolled-a-1-on-adulting-crewneck",
+    "group": "apparel",
+    "name": "I Rolled a 1 on Adulting Crewneck",
+    "summary": "Taxes: failed. Laundry: failed. Emails: failed. A twenty-sided die showing the only number it knows, across the back of a crewneck.",
+    "includes": "Front mark · back print",
+    "price": 42.99,
+    "priceFrom": true,
+    "image": "/images/shop/rolled-a-1-on-adulting-crewneck.webp",
+    "alt": "Sand crewneck with a twenty-sided die showing 1 and the words I Rolled a 1 on Adulting on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651419165"
+    }
+  },
+  {
+    "slug": "trust-no-chest-crewneck",
+    "group": "apparel",
+    "name": "Trust No Chest Crewneck",
+    "summary": "Perception check first, always. A crewneck for anyone who has lost a hand to the loot, with a toothy treasure chest across the back.",
+    "includes": "Front mark · back print",
+    "price": 42.99,
+    "priceFrom": true,
+    "image": "/images/shop/trust-no-chest-crewneck.webp",
+    "alt": "Black crewneck with a toothy treasure chest and the words Trust No Chest on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4647353916"
+    }
+  },
+  {
+    "slug": "roll-for-initiative-tee",
+    "group": "apparel",
+    "name": "Roll for Initiative Tee",
+    "summary": "Turn order is final, no takebacks. A tee with a big twenty-sided die across the back.",
+    "includes": "Front mark · back print",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/roll-for-initiative-tee.webp",
+    "alt": "Green tee with the words Roll for Initiative over a red twenty-sided die on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4647374771"
+    }
+  },
+  {
+    "slug": "mimic-rescue-sweatshirt",
+    "group": "apparel",
+    "name": "Mimic Rescue Society Sweatshirt",
+    "summary": "No chest left behind. A crewneck for the adventurer who thinks every mimic deserves a loving home, with a small badge on the chest and the full seal across the back.",
+    "includes": "5 colors · S to 5XL",
+    "price": 42.99,
+    "priceFrom": true,
+    "image": "/images/shop/mimic-rescue-sweatshirt.webp",
+    "alt": "Mimic Rescue Society sweatshirt, showing the large seal printed on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4645785392"
+    }
+  },
+  {
+    "slug": "guild-tee",
+    "group": "apparel",
+    "name": "Guild of Questionable Decisions Tee",
+    "summary": "Members roll at disadvantage. Small crest on the front, full guild crest on the back.",
+    "includes": "Comfort Colors · back print",
+    "price": 29.99,
+    "priceFrom": true,
+    "image": "/images/shop/guild-tee.webp",
+    "alt": "Black tee with the large Guild of Questionable Decisions crest on the back",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4646594496"
+    }
+  },
+  {
+    "slug": "crit-happens-mug",
+    "group": "mugs",
+    "name": "Crit Happens Mug",
+    "summary": "Natural twenty, eventually. A big Crit Happens print under a twenty-sided die, on a white mug.",
+    "includes": "White ceramic",
+    "price": 14.99,
+    "priceFrom": true,
+    "image": "/images/shop/crit-happens-mug.webp",
+    "alt": "White mug with a twenty-sided die showing 20 and the words Crit Happens",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651393771"
+    }
+  },
+  {
+    "slug": "my-dice-are-cursed-mug",
+    "group": "mugs",
+    "name": "My Dice Are Cursed Mug",
+    "summary": "Four 1s in a row is not a sample size issue. Gothic lettering over a twenty-sided die that landed on 1, on a white mug.",
+    "includes": "White ceramic",
+    "price": 14.99,
+    "priceFrom": true,
+    "image": "/images/shop/my-dice-are-cursed-mug.webp",
+    "alt": "White mug with the words My Dice Are Cursed over a red twenty-sided die showing 1",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651391686"
+    }
+  },
+  {
+    "slug": "healing-potion-mug",
+    "group": "mugs",
+    "name": "Healing Potion (It's Soup) Mug",
+    "summary": "Heals 2d4 + feelings. Rarity: grandma's recipe. An item card for the most useful potion there is, on a white mug.",
+    "includes": "White ceramic",
+    "price": 14.99,
+    "priceFrom": true,
+    "image": "/images/shop/healing-potion-mug.webp",
+    "alt": "White mug with an item card reading Healing Potion, it's soup",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651410786"
+    }
+  },
+  {
+    "slug": "rolled-a-1-on-adulting-mug",
+    "group": "mugs",
+    "name": "I Rolled a 1 on Adulting Mug",
+    "summary": "Taxes: failed. Laundry: failed. Emails: failed. A twenty-sided die showing the only number it knows, on a white mug.",
+    "includes": "White ceramic",
+    "price": 14.99,
+    "priceFrom": true,
+    "image": "/images/shop/rolled-a-1-on-adulting-mug.webp",
+    "alt": "White mug with a twenty-sided die showing 1 and the words I Rolled a 1 on Adulting",
+    "stores": {
+      "etsy": "https://www.etsy.com/listing/4651410724"
     }
   },
   {
